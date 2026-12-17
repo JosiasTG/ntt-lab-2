@@ -17,6 +17,6 @@ public class Car {
   private String brand;
   private String model;
   private Double price;
-  private boolean status;
+  private String status;
 
 }

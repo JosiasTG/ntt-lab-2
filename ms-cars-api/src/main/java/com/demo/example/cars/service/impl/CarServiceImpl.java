@@ -16,7 +16,7 @@ public class CarServiceImpl implements CarService {
 
   @Override
   public List<Car> listCar() {
-    return carsRepository.findAll();
+    return carsRepository.findByStatus("1");
   }
 
   @Override
