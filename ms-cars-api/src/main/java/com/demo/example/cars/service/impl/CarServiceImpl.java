@@ -22,7 +22,8 @@ public class CarServiceImpl implements CarService {
   @Override
   public Car getCar(String id) {
     return carsRepository.findById(id)
-        .orElseThrow(() -> new NoSuchElementException("No existe id: " + id));
+            .filter(car -> "1".equals(car.getStatus())) // solo autos activos
+            .orElseThrow(() -> new NoSuchElementException("No existe id: " + id));
   }
 
   @Override
